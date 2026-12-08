@@ -940,7 +940,9 @@ function evalCondToken(tok, ctx){
   if (tok === 'Matins') return ctx.service === 'Matins';
   if (tok === 'MidnightPraises') return ctx.service === 'MidnightPraises';
   if (tok === 'KoiahkSeason') return ctx.seasonKey === 'KoiahkSeason';
-  if (tok === 'Nativity' || tok === 'NativityPeriod' || tok === 'NativityParamoun') return ctx.seasonKey === 'Nativity' || ctx.seasonKey === 'NativityFast';
+  if (tok === 'NativityFast') return ctx.seasonKey === 'NativityFast' || ctx.seasonKey === 'KoiahkSeason';
+  if (tok === 'Nativity' || tok === 'NativityPeriod') return ctx.seasonKey === 'Nativity';
+  if (tok === 'StMaryFast') return ctx.seasonKey === 'VirginMaryFast';
   if (tok === 'Theophany' || tok === 'TheophanyPeriod' || tok === 'TheophanyParamoun') return ctx.seasonKey === 'Theophany';
   if (tok === 'GreatFast') return ctx.seasonKey === 'GreatFast';
   if (tok === 'JonahFast') return ctx.seasonKey === 'JonahFast';
@@ -966,6 +968,10 @@ function evalCondToken(tok, ctx){
   if (/^(First|Second|Third|Fourth)SundayOfKoiahk$/i.test(tok)) {
     const ord = {first:1,second:2,third:3,fourth:4}[tok.match(/^(First|Second|Third|Fourth)/i)[1].toLowerCase()];
     return ctx.day === 0 && ctx.copt.m === 4 && sunIdx === ord;
+  }
+  if (/^(First|Second|Third|Fourth)WeekOfKoiahk$/i.test(tok)) {
+    const ord = {first:1,second:2,third:3,fourth:4}[tok.match(/^(First|Second|Third|Fourth)/i)[1].toLowerCase()];
+    return ctx.seasonKey === 'KoiahkSeason' && sunIdx === ord;
   }
   return false;
 }
