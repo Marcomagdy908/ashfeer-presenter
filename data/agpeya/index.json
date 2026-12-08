@@ -1,0 +1,100 @@
+{
+  "category": "agpeya",
+  "titleAr": "الأجبية المقدسة — صلوات السواعي والطقس",
+  "titleEn": "The Agpeya (Book of Hours & Rites)",
+  "files": [
+    {
+      "id": "hours",
+      "file": "hours.json",
+      "path": "src/data/agpeya/hours.json",
+      "titleAr": "الأجبية المقدسة - صلوات السواعي",
+      "hoursCount": 11,
+      "hours": [
+        {
+          "order": 1,
+          "id": "01_matins_baker",
+          "titleAr": "صَلاةُ بَاكِرٍ",
+          "titleEn": "",
+          "sectionsCount": 43
+        },
+        {
+          "order": 2,
+          "id": "02_terce_3rd_hour",
+          "titleAr": "صَلاةُ السَّاعَةِ الثَالِثَةِ",
+          "titleEn": "",
+          "sectionsCount": 29
+        },
+        {
+          "order": 3,
+          "id": "03_sext_6th_hour",
+          "titleAr": "صَلاةُ السَّاعَةِ السَّادِسَةِ",
+          "titleEn": "",
+          "sectionsCount": 29
+        },
+        {
+          "order": 4,
+          "id": "04_none_9th_hour",
+          "titleAr": "صَلاةُ السَّاعَةِ التَّاسِعَةِ",
+          "titleEn": "",
+          "sectionsCount": 29
+        },
+        {
+          "order": 5,
+          "id": "05_vespers_11th_hour",
+          "titleAr": "صَلاةُ السَّاعَةِ الحَادِيَة عَشَر (الغروب)",
+          "titleEn": "",
+          "sectionsCount": 26
+        },
+        {
+          "order": 6,
+          "id": "06_compline_12th_hour",
+          "titleAr": "صَلاةُ السَّاعَةِ الثَانِية عَشَر (النوم)",
+          "titleEn": "",
+          "sectionsCount": 32
+        },
+        {
+          "order": 7,
+          "id": "07_veil_prayer",
+          "titleAr": "صَلاةُ السِّتَارِ",
+          "titleEn": "",
+          "sectionsCount": 48
+        },
+        {
+          "order": 8,
+          "id": "08_midnight_watch_1",
+          "titleAr": "صَلاةُ نِصْفِ الليْلِ الخِدْمَةُ الأولَى",
+          "titleEn": "",
+          "sectionsCount": 26
+        },
+        {
+          "order": 9,
+          "id": "09_midnight_watch_2",
+          "titleAr": "صَلاةُ نِصْفِ الليْلِ الخِدْمَةُ الثَانِيَةُ",
+          "titleEn": "",
+          "sectionsCount": 26
+        },
+        {
+          "order": 10,
+          "id": "10_midnight_watch_3",
+          "titleAr": "صَلاةُ نِصْفِ الليْلِ الخِدْمَةُ الثَالِثَةُ",
+          "titleEn": "",
+          "sectionsCount": 35
+        },
+        {
+          "order": 11,
+          "id": "11_other_prayers",
+          "titleAr": "صَلَواتٌ أُخْرَى",
+          "titleEn": "",
+          "sectionsCount": 12
+        }
+      ]
+    },
+    {
+      "id": "rites",
+      "file": "rites.json",
+      "path": "src/data/agpeya/rites.json",
+      "titleAr": "طقس الكنيسة القبطية الأرثوذكسية",
+      "itemsCount": 18
+    }
+  ]
+}

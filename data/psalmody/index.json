@@ -1,0 +1,13 @@
+{
+  "category": "psalmody",
+  "titleAr": "الإبصلمودية المقدسة — تسبحة نصف الليل وعشية وباكر والذكصولوجيات",
+  "titleEn": "The Holy Psalmody (Midnight Praises, Vespers, Morning, Theotokias, Doxologies)",
+  "collections": [
+    {
+      "id": "midnight_praises",
+      "path": "src/data/psalmody/midnight_praises",
+      "filesCount": 9,
+      "hasIndexFile": false
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "category": "katameros",
+  "titleAr": "القطمارس الكنسي والقراءات اليومية والسنوية",
+  "titleEn": "Katameros Lectionary & Daily Readings",
+  "copticReaderData": [
+    {
+      "id": "passages_catholic_acts",
+      "file": "passages_catholic_acts.json",
+      "path": "src/data/katameros/passages_catholic_acts.json",
+      "entriesCount": 311,
+      "sizeKB": 2080.8
+    },
+    {
+      "id": "passages_luke_john",
+      "file": "passages_luke_john.json",
+      "path": "src/data/katameros/passages_luke_john.json",
+      "entriesCount": 234,
+      "sizeKB": 1504.4
+    },
+    {
+      "id": "passages_matthew_mark",
+      "file": "passages_matthew_mark.json",
+      "path": "src/data/katameros/passages_matthew_mark.json",
+      "entriesCount": 189,
+      "sizeKB": 1115.1
+    },
+    {
+      "id": "passages_pauline",
+      "file": "passages_pauline.json",
+      "path": "src/data/katameros/passages_pauline.json",
+      "entriesCount": 193,
+      "sizeKB": 1625.6
+    },
+    {
+      "id": "passages_prophecies",
+      "file": "passages_prophecies.json",
+      "path": "src/data/katameros/passages_prophecies.json",
+      "entriesCount": 128,
+      "sizeKB": 979.2
+    },
+    {
+      "id": "passages_psalms",
+      "file": "passages_psalms.json",
+      "path": "src/data/katameros/passages_psalms.json",
+      "entriesCount": 501,
+      "sizeKB": 418.1
+    },
+    {
+      "id": "rules",
+      "file": "rules.json",
+      "path": "src/data/katameros/rules.json",
+      "entriesCount": 3,
+      "sizeKB": 152.1
+    }
+  ]
+}

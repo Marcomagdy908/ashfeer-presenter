@@ -1,0 +1,107 @@
+{
+  "category": "kholaji",
+  "titleAr": "الخولاجي المقدس — القداسات الإلهية ورفع البخور والقواعد الطقسية",
+  "titleEn": "The Holy Euchologion (Kholaji Liturgies & Raising of Incense)",
+  "totalFiles": 10,
+  "files": [
+    {
+      "id": "catechumens",
+      "file": "catechumens.json",
+      "path": "src/data/kholaji/catechumens.json",
+      "titleAr": "قداس الموعوظين (تقديم الحمل وقداس الكلمة)",
+      "titleCop": "Ϯⲗⲓⲧⲟⲩⲣⲅⲓⲁ ⲛ̀ⲧⲉ ⲛⲓⲕⲁⲧⲏⲭⲟⲩⲙⲉⲛⲟⲥ",
+      "titleEn": "Liturgy of the Catechumens",
+      "totalSections": 40,
+      "sizeKB": 390
+    },
+    {
+      "id": "distribution",
+      "file": "distribution.json",
+      "path": "src/data/kholaji/distribution.json",
+      "titleAr": "صلوات التوزيع والختام",
+      "titleCop": "Ⲡⲓⲱⲣϫ ⲛ̀ⲧⲉ ⲛⲓⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲑⲟⲩⲁⲃ",
+      "titleEn": "Distribution of the Holy Mysteries and Conclusion",
+      "totalSections": 4,
+      "sizeKB": 60.1
+    },
+    {
+      "id": "holy_fractures",
+      "file": "holy_fractures.json",
+      "path": "src/data/kholaji/holy_fractures.json",
+      "titleAr": "صلوات القِسَم المقدسة",
+      "titleCop": "Ⲛⲓⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲛⲓⲫⲁϣⲓ",
+      "titleEn": "Prayers of the Holy Fractions",
+      "totalSections": 25,
+      "sizeKB": 331
+    },
+    {
+      "id": "raising_incense_matins",
+      "file": "raising_incense_matins.json",
+      "path": "src/data/kholaji/raising_incense_matins.json",
+      "titleAr": "رفع بخور باكر",
+      "titleCop": "Ⲡⲓⲧⲁⲗⲟ ⲙ̀ⲡⲓⲥⲑⲟⲓⲛⲟⲩϥⲓ ⲛ̀ⲧⲉ ϩⲁⲛⲁⲧⲟⲩⲓ",
+      "titleEn": "Raising of Incense - Matins",
+      "totalSections": 36,
+      "sizeKB": 439.8
+    },
+    {
+      "id": "raising_incense_vespers",
+      "file": "raising_incense_vespers.json",
+      "path": "src/data/kholaji/raising_incense_vespers.json",
+      "titleAr": "رفع بخور عشية",
+      "titleCop": "Ⲡⲓⲧⲁⲗⲟ ⲙ̀ⲡⲓⲥⲑⲟⲓⲛⲟⲩϥⲓ ⲛ̀ⲧⲉ ϩⲁⲛⲁⲣⲟⲩϩⲓ",
+      "titleEn": "Raising of Incense - Vespers",
+      "totalSections": 33,
+      "sizeKB": 400.2
+    },
+    {
+      "id": "seasonal_pool",
+      "file": "seasonal_pool.json",
+      "path": "src/data/kholaji/seasonal_pool.json",
+      "titleAr": "seasonal_pool",
+      "titleCop": "",
+      "titleEn": "",
+      "totalSections": 2174,
+      "sizeKB": 1166.4
+    },
+    {
+      "id": "seasonal_rules",
+      "file": "seasonal_rules.json",
+      "path": "src/data/kholaji/seasonal_rules.json",
+      "titleAr": "seasonal_rules",
+      "titleCop": "",
+      "titleEn": "",
+      "sizeKB": 133.4
+    },
+    {
+      "id": "st_basil",
+      "file": "st_basil.json",
+      "path": "src/data/kholaji/st_basil.json",
+      "titleAr": "قداس المؤمنين - القداس الباسيلي",
+      "titleCop": "Ϯⲁ̀ⲛⲁⲫⲟⲣⲁ ⲛ̀ⲧⲉ ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲃⲁⲥⲓⲗⲓⲟⲥ",
+      "titleEn": "Liturgy of the Faithful - St. Basil",
+      "totalSections": 26,
+      "sizeKB": 499.1
+    },
+    {
+      "id": "st_cyril",
+      "file": "st_cyril.json",
+      "path": "src/data/kholaji/st_cyril.json",
+      "titleAr": "قداس المؤمنين - القداس الكيرلسي",
+      "titleCop": "Ϯⲁ̀ⲛⲁⲫⲟⲣⲁ ⲛ̀ⲧⲉ ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲕⲩⲣⲓⲗⲗⲟⲥ",
+      "titleEn": "Liturgy of the Faithful - St. Cyril",
+      "totalSections": 26,
+      "sizeKB": 543.5
+    },
+    {
+      "id": "st_gregory",
+      "file": "st_gregory.json",
+      "path": "src/data/kholaji/st_gregory.json",
+      "titleAr": "قداس المؤمنين - القداس الغريغوري",
+      "titleCop": "Ϯⲁ̀ⲛⲁⲫⲟⲣⲁ ⲛ̀ⲧⲉ ⲡⲓⲁ̀ⲅⲓⲟⲥ ⲄⲣⲏⲄⲟⲣⲓⲟⲥ",
+      "titleEn": "Liturgy of the Faithful - St. Gregory",
+      "totalSections": 26,
+      "sizeKB": 534.3
+    }
+  ]
+}

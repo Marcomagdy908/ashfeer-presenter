@@ -1,0 +1,9 @@
+{
+  "name": "ashfeer-presenter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone prayer & liturgy presenter with bundled Coptic Orthodox JSON datasets",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
